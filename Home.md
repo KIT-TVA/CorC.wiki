@@ -27,6 +27,8 @@ To install the CorC tool, you can use the update site or install the plugins in 
   Search and install Eclipse Xtext<br><br>
   Visit https://www.key-project.org/download/ and follow the introductions to install KeY (KeY-Based Eclipse Projects)
 
+4. Create a second Eclipse Application configuration to use the editor
+
 Instead of 3. the Installation with update site can be used, but only select the feature _DependenciesFeature_
 
 ## Usage of the editor
