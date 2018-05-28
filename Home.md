@@ -34,4 +34,4 @@ New textual editor files can be created by right clicking in the explorer _New >
 
 New graphical editor files can be created by right clicking in the explorer _New > Other > Graphiti Example Diagram > Next > cbc > name > Finish_
 
-To functionality of the editor can be seen in the following screencast
+The functionality of the editor can be seen in the following screencast:
