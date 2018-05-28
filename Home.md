@@ -8,12 +8,12 @@ programs following the CbC approach. Starting with an abstract specification, ou
 ## Installation
 To install the CorC tool, you can use the update site or install the plugins in this repository. Eclipse Modeling Tools in the version Neon or newer is required https://www.eclipse.org/downloads/eclipse-packages/.
 
-## Installation with update site
+### Installation with update site
 1. Check out the de.tu_bs.cs.isf.cbc.tool.update plugin.
 2. In Eclipse _Help > Install new software > Add... > Local > Navigate to the update site_
 3. Select all features and continue the installation
 
-## Installation of plugins
+### Installation of plugins
 1. Check out all plugins.
 2. In de.tu-bs.cs.isf.cbc.model<br>
   Open File cbcmodel.genmodel<br>
