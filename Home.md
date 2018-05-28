@@ -32,6 +32,6 @@ Instead of 3. the Installation with update site can be used, but only select the
 ## Usage of the editor
 New textual editor files can be created by right clicking in the explorer _New > File > name.cbctxt > Finish_
 
-New graphical editor files can be created by right clicking in the explorer _New > Other > Graphiti Example Diagram > Next > cbc > name > Finish_
+New graphical editor files can be created by right clicking in the explorer _New > Other > Graphiti Example Diagram > Next > cbc > Next > name > Finish_
 
 The functionality of the editor can be seen in the following screencast:
