@@ -1,2 +1,35 @@
 # Welcome to the CorC wiki!
-CorC is an Editor to construct algorithms following the correctness by construction approach.
+CorC is an editor to construct algorithms following the Correctness-by-Construction approach.
+
+Correctness-by-Construction (CbC) is an approach to incrementally
+create correct programs. Guided by pre-/postcondition specications, a program is created using refinement rules, guaranteeing the resulting implementation is correct. We implemented a graphical and textual IDE to create
+programs following the CbC approach. Starting with an abstract specification, our tool supports CbC developers to refine a program by a sequence of refinement steps and to verify the correctness of these refinement steps using a theorem prover.
+
+## Installation
+To install the CorC tool, you can use the update site or install the plugins in this repository. Eclipse Modeling Tools in the version Neon or newer is required https://www.eclipse.org/downloads/eclipse-packages/.
+
+## Installation with update site
+1. Check out the de.tu_bs.cs.isf.cbc.tool.update plugin.
+2. In Eclipse _Help > Install new software > Add... > Local > Navigate to the update site _
+3. Select all features and continue the installation
+
+## Installation of plugins
+1. Check out all plugins.
+2. In de.tu-bs.cs.isf.cbc.model<br>
+  Open File cbcmodel.genmodel<br>
+    Generate Model, Edit and Editor code
+
+3. Install dependencies manually:<br>
+  In Eclipse _Help > Install new software_<br>
+  Search and install Graphiti SDK Plus<br><br>
+  In Eclipse _Help > Eclipse Marketplace_<br>
+  Search and install JaMoPP<br>
+  Search and install Eclipse Xtext<br><br>
+  Visit https://www.key-project.org/download/ and follow the introductions to install KeY (KeY-Based Eclipse Projects)
+
+Instead of 3. the Installation with update site can be used, but only select the feature _DependenciesFeature_
+
+## Usage of the editor
+
+
+
