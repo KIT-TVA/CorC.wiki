@@ -10,7 +10,7 @@ To install the CorC tool, you can use the update site or install the plugins in 
 
 ## Installation with update site
 1. Check out the de.tu_bs.cs.isf.cbc.tool.update plugin.
-2. In Eclipse _Help > Install new software > Add... > Local > Navigate to the update site _
+2. In Eclipse _Help > Install new software > Add... > Local > Navigate to the update site_
 3. Select all features and continue the installation
 
 ## Installation of plugins
@@ -30,6 +30,8 @@ To install the CorC tool, you can use the update site or install the plugins in 
 Instead of 3. the Installation with update site can be used, but only select the feature _DependenciesFeature_
 
 ## Usage of the editor
+New textual editor files can be created by right clicking in the explorer _New > File > name.cbctxt > Finish_
 
+New graphical editor files can be created by right clicking in the explorer _New > Other > Graphiti Example Diagram > Next > cbc > name > Finish_
 
-
+To functionality of the editor can be seen in the following screencast
