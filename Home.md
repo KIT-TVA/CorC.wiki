@@ -37,4 +37,7 @@ New textual editor files can be created by right clicking in the explorer _New >
 New graphical editor files can be created by right clicking in the explorer _New > Other > Graphiti Example Diagram > Next > cbc > Next > name > Finish_
 
 The functionality of the editor can be seen in the following screencast:
-<video src="https://github.com/TUBS-ISF/CorC/blob/master/Screencasts/2018-05-29_10-49-26.mp4" width="320" height="200" controls preload></video>
+<video width="320" height="200" controls preload> 
+    <source src="https://github.com/TUBS-ISF/CorC/blob/master/Screencasts/2018-05-29_10-49-26.mp4"></source> 
+    <source src="https://github.com/TUBS-ISF/CorC/blob/master/Screencasts/2018-05-29_10-49-26.webmsd.webm"></source> 
+</video>
