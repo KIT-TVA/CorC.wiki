@@ -36,4 +36,28 @@ New textual editor files can be created by right clicking in the explorer _New >
 
 New graphical editor files can be created by right clicking in the explorer _New > Other > Graphiti Example Diagram > Next > cbc > Next > name > Finish_
 
-The functionality of the editor can be seen in the following screencast:
+The functionality of the editor can be seen in the following screencasts:
+
+### Full functionality of the editor
+In this video, a linear search algorithm is constructed and proven in the graphical editor<br>
+https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalLinearSearch.mp4
+
+If this is to long, a smaller example is shown here.<br>
+https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalSimpleExample.mp4
+
+An example in textual editor is shown here.<br>
+https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/TextualSimpleExample.mp4
+
+### Proofs with the editor
+To prove a program in the graphical editor, you have to right click the concrete statement, a repetition statement, or a selection statement and choose _Verify > Verify..._. The shown helper.key file has to be created manually to specify specific predicates. Instead of predicates, Java methods can also be used in specification and code in the editor. The Java class has to be in the src-folder of the project.
+https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalProve.mp4
+
+To prove a program in the textual editor, you have to save the file and the KeY-problem-files are automatically genereated. By selecting the files and pressing _VerifyStatements_ in the tool bar, the proof starts automatically. In the editor, _right click > Verification_ shows unproven statements. As in the graphical editor, helper methods and predicates have to be defined manually.<br>
+https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/TextualProve.mp4
+
+### Traversal between both editors
+To get from the graphical to the textual editor: _right click > Edit > Generate textual representation_<br>
+https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalToTextual.mp4
+
+To get from the textual to the graphical editor: Select the associated cbcmodel file of the textual editor and press _GenerateGraphical_ in the tool bar.<br>
+https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/TextualToGraphical.mp4
