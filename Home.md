@@ -52,7 +52,7 @@ https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/TextualSimple
 To prove a program in the graphical editor, you have to right click the concrete statement, a repetition statement, or a selection statement and choose _Verify > Verify..._. The shown helper.key file has to be created manually to specify specific predicates. Instead of predicates, Java methods can also be used in specification and code in the editor. The Java class has to be in the src-folder of the project.
 https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalProve.mp4
 
-To prove a program in the textual editor, you have to save the file and the KeY-problem-files are automatically genereated. By selecting the files and pressing _VerifyStatements_ in the tool bar, the proof starts automatically. In the editor, _right click > Verification_ shows unproven statements. As in the graphical editor, helper methods and predicates have to be defined manually.<br>
+To prove a program in the textual editor, you have to save the file and the KeY-problem-files are automatically generated. By selecting the files and pressing _VerifyStatements_ in the tool bar, the proof starts automatically. In the editor, _right click > Verification_ shows unproven statements. As in the graphical editor, helper methods and predicates have to be defined manually.<br>
 https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/TextualProve.mp4
 
 ### Traversal between both editors
