@@ -1,4 +1,4 @@
-# Welcome to the CorC wiki!
+# Welcome to the CorC and CCorC wiki!
 CorC is an editor to construct algorithms following the Correctness-by-Construction approach.
 
 Correctness-by-Construction (CbC) is an approach to incrementally
