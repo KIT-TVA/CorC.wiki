@@ -1,0 +1,2 @@
+C-CorC is an extension of CorC. C-CorC is a tool for an refinement-based approach allowing to specify
+information flow policies first and to create programs which comply to these policies by construction.
