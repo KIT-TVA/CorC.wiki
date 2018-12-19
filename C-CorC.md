@@ -9,9 +9,9 @@ To install the C-CorC tool, you can use the update site or install the plugins i
 2. In Eclipse _Help > Install new software > Add... > Local > Navigate to the update site_
 3. Select all features and continue the installation
 
-### Installation of plugins
+### Manual installation
 1. Check out all plugins in the CCorC folder
-2. In de.tu-bs.cs.isf.cbc.model<br>
+2. In de.tu-bs.cs.isf.cbc.model and in de.tu-bs.cs.isf.taxonomy.model<br>
   Open File cbcmodel.genmodel<br>
     Generate Model, Edit and Editor code
 
@@ -30,6 +30,8 @@ Instead of 3. the Installation with update site can be used, but only select the
 ## Usage of the editor
 
 New graphical editor files can be created by right clicking in the explorer _New > Other > CorC > new CorC File > Next > CorC diagram and [name] and [path] > Finish_
+
+New textual editor files can be created by right clicking in the explorer _New > Other > CorC > new CorC File > Next > CorC textual and [name] and [path] > Finish_
 
 The CorC functionality of the editor can be seen in the following screencasts:
 
