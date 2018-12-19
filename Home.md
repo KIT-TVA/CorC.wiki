@@ -13,9 +13,9 @@ To install the CorC tool, you can use the update site or install the plugins in 
 2. In Eclipse _Help > Install new software > Add... > Local > Navigate to the update site_
 3. Select all features and continue the installation
 
-### Installation of plugins
+### Manual installation
 1. Check out all plugins except for the plugins in the CCorC folder
-2. In de.tu-bs.cs.isf.cbc.model<br>
+2. In de.tu-bs.cs.isf.cbc.model and in de.tu-bs.cs.isf.taxonomy.model<br><br>
   Open File cbcmodel.genmodel<br>
     Generate Model, Edit and Editor code
 
@@ -32,9 +32,9 @@ To install the CorC tool, you can use the update site or install the plugins in 
 Instead of 3. the Installation with update site can be used, but only select the feature _DependenciesFeature_
 
 ## Usage of the editor
-New textual editor files can be created by right clicking in the explorer _New > Other > CorC > new CorC File > Next > CorC textual and [name] and [path] > Finish_
-
 New graphical editor files can be created by right clicking in the explorer _New > Other > CorC > new CorC File > Next > CorC diagram and [name] and [path] > Finish_
+
+New textual editor files can be created by right clicking in the explorer _New > Other > CorC > new CorC File > Next > CorC textual and [name] and [path] > Finish_
 
 The functionality of the editor can be seen in the following screencasts:
 
@@ -42,7 +42,7 @@ The functionality of the editor can be seen in the following screencasts:
 In this video, a linear search algorithm is constructed and proven in the graphical editor<br>
 https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalLinearSearch.mp4
 
-If this is to long, a smaller example is shown here.<br>
+If this is too long, a smaller example is shown here.<br>
 https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalSimpleExample.mp4
 
 An example in textual editor is shown here.<br>
