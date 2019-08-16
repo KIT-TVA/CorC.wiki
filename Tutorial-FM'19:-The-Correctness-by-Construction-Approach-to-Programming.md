@@ -3,6 +3,8 @@
 
 **Porto, Portugal**
 
+Registration for the tutorial: https://bit.ly/2JfdBjO
+
 # Presenters
 Ina Schaefer i.schaefer@tu-bs.de https://www.tu-braunschweig.de/isf/team/schaefer
 
