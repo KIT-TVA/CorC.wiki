@@ -14,6 +14,10 @@ Loek Cleophas loek@fastar.org https://www.tue.nl/en/research/researchers/loek-cl
 
 Bruce W. Watson bruce@fastar.org http://suinformatics.com/staff/
 
+# Schedule
+
+The tutorial will take place on Thursday October 10, 10:30-12:30 (between morning coffee break and lunch break) and 14:00-15:00 (between lunch break and afternoon coffee break).
+
 # Content
 Correctness-by-Construction (CbC) is an approach to incrementally create formally correct programs guided by pre- and postcondition specifications. A program is created using refinement rules that guarantee the resulting implementation is correct with respect to the specification.
  
@@ -24,8 +28,6 @@ In the tutorial, we want to introduce participants to the CbC approach to progra
 The purpose of the tutorial is to influence the way the participants approach the task of developing algorithms. Instead of specifying a problem and solving the problem by coding with gut feelings and intuitions, we want to focus on the more formal CbC approach to construct programs. The participants should reflect on their coding style and find their best practice to construct formally correct programs.
 
 The tutorial relies on the following easily accessible text book: Derrick G. Kourie, Bruce W. Watson: The Correctness-by-Construction Approach to Programming. Springer 2012, ISBN 978-3-642-27918-8,
-
-Planned Duration: ½ Day
 
 # Agenda: 
 1. Introduction to CbC (Motivation and Foundations)
