@@ -1,5 +1,6 @@
-# Welcome to the CorC and [[C-CorC|C CorC]] wiki!
+# Welcome to the CorC wiki!
 CorC is an editor to construct algorithms following the Correctness-by-Construction approach.
+The information flow implementation is explained on the following site[[CorC|C CorC]].
 
 Correctness-by-Construction (CbC) is an approach to incrementally
 create correct programs. Guided by pre-/postcondition specications, a program is created using refinement rules, guaranteeing the resulting implementation is correct. We implemented a graphical and textual IDE to create
