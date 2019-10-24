@@ -1,16 +1,15 @@
-C-CorC is an extension of [[CorC|Home]]. C-CorC is a tool for an refinement-based approach allowing to specify
-information flow policies first and to create programs which comply to these policies by construction.
+CorC for information flow is an extension of [[CorC|Home]]. CorC is a tool for an refinement-based approach allowing to specify information flow policies first and to create programs which comply to these policies by construction.
 
 ## Installation
-To install the C-CorC tool, you can use the update site or install the plugins in this repository. Eclipse Modeling Tools in the version Neon or newer is required https://www.eclipse.org/downloads/eclipse-packages/.
+To install the CorC tool, you can use the update site or install the plugins in this repository. Eclipse Modeling Tools in the version Neon or newer is required https://www.eclipse.org/downloads/eclipse-packages/.
 
 ### Installation with update site
-1. Check out the de.tu_bs.cs.isf.ccorc.tool.update plugin
+1. Check out the de.tu_bs.cs.isf.ccorc.tool.update plugin in the CCorC branch
 2. In Eclipse _Help > Install new software > Add... > Local > Navigate to the update site_
 3. Select all features and continue the installation
 
 ### Manual installation
-1. Check out all plugins in the CCorC folder
+1. Check out all plugins in the CCorC branch
 2. In de.tu-bs.cs.isf.cbc.model and in de.tu-bs.cs.isf.taxonomy.model<br>
   Open File cbcmodel.genmodel<br>
     Generate Model, Edit and Editor code
@@ -46,5 +45,5 @@ https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalSimp
 To prove a program in the graphical editor, you have to right click the concrete statement, a repetition statement, or a selection statement and choose _Verify > Verify..._. The shown helper.key file has to be created manually to specify specific predicates. Instead of predicates, Java methods can also be used in specification and code in the editor. The Java class has to be in the src-folder of the project.
 https://raw.githubusercontent.com/TUBS-ISF/CorC/master/Screencasts/GraphicalProve.mp4
 
-### Using C-CorC
-To use the C-CorC functionaly, you can create new low or high variables by adding _Variables_ and _Variable_ from the palette, and using these variables in the conditions. A high variables _x_ can be introduced by using _high(x);_ in front of a condition.
+### Using CorC for information flow
+To use the information flow functionaly, you can create new secure variables by adding _Variables_ and _Variable_ from the palette, and using these variables in the program. For example, a private variables _x_ can be introduced by writing private in the _Confidentiality_ column.
