@@ -15,7 +15,7 @@ To install the CorC tool, you can use the update site or install the plugins in 
 3. Select all features and continue the installation
 
 ### Manual installation
-1. Check out all plugins except for the plugins in the CCorC folder
+1. Check out all plugins from the master branch
 2. In de.tu-bs.cs.isf.cbc.model and in de.tu-bs.cs.isf.taxonomy.model<br>
   Open File [...].genmodel<br>
     Generate Model, Edit and Editor code
