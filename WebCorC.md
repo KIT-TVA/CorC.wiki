@@ -1,1 +1,1 @@
-CorC as Web application is available at: https://www.isf.cs.tu-bs.de/WebCorC/
+CorC as web application is available at: https://www.isf.cs.tu-bs.de/WebCorC/
