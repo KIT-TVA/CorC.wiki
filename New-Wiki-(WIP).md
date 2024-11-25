@@ -62,15 +62,15 @@ Let us consider the program from the [CbC Example](#cbc-example) section. We wan
 1. Create a new Java Project: `File -> New -> Project... -> Java Project`.
 2. Create a folder named `iseven` inside the folder `src`.
 3. Create a new CorC diagram: `Right-click -> New -> Other... -> new CorC File`. We name it `iseven`, which yields the project structure:
-[[https://github.com/KIT-TVA/CorC/tree/master/Wiki/corc-example-project-structure.png]]
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-project-structure.png]]
 4. Now we start creating the CbC program for the [program](#cbc-example). We introduced the `Formula f` including it's pre- and postcondition and the variables `boolean ret` and `int n` inside the `Variables` block using drag-and-drop from the `Palette`.
-[[https://github.com/KIT-TVA/CorC/tree/master/Wiki/corc-example-formula.png]]
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-formula.png]]
 5. We now introduce a `SelectionStatement s` and add another guard by drag-and-dropping a `ExtraSelection` onto the selection `s`. We also connect the abstract hoare triple `f` with selection `s` using the `Refinement` connection.
-[[https://github.com/KIT-TVA/CorC/tree/master/Wiki/corc-example-selection.png]]
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-selection.png]]
 6. Finally, we add two return assignments `ReturnStatement` and connect them to the selection `s`.
-[[https://github.com/KIT-TVA/CorC/tree/master/Wiki/corc-example-full.png]]
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-full.png]]
 7. We now [verify](#verification) the CbC program.
-[[https://github.com/KIT-TVA/CorC/tree/master/Wiki/corc-example-verified.png]]
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-verified.png]]
 
 ## CorC Refinement Rules
 CorC's refinement rules build a superset of CbC's refinement rules. Additional refinement rules are:
@@ -109,7 +109,7 @@ The CorC ecosystem provides a plethora of extensions. We now list the most commo
 
 ## Graphical Editor
 The graphical editor provides diagram elements to create CbC programs graphically.
-[[https://github.com/KIT-TVA/CorC/tree/master/Wiki/graphical-editor.png]]
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/graphical-editor.png]]
 
 - The white canvas contains the content of a CbC program, which in this case is called `graphical_editor`.
 - The `Palette` contains all tools to manipulate the diagram, including all [CorC refinements](#corc-refinement-rules).
@@ -161,7 +161,7 @@ Test one or more refinements in the graphical editor by:
 2. Right-click a refinement or anywhere else in a CbC method diagram.
 3. Select `Test` and a suitable testing option.
 4. *(Optional)* Navigate to the `Console` tab to view status information during and after testing.
-[[https://github.com/KIT-TVA/CorC/tree/master/Wiki/testing-window.png]]
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/testing-window.png]]
 
 ## Mutation Generation
 The mutation feature allows the mutation of refinements that contain Java code with [MuJava](https://cs.gmu.edu/~offutt/mujava/). Furthermore, mutating conditions via a separate mutation module that does not use MuJava is possible.
