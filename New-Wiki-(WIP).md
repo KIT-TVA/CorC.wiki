@@ -61,8 +61,7 @@ Let us consider the program from the [CbC Example](#cbc-example) section. We wan
 (TODO: Stepwise creation of the program in CorC with pictures and descriptions.)
 1. Create a new Java Project: `File -> New -> Project... -> Java Project`.
 2. Create a folder named `iseven` inside the folder `src`.
-3. Create a new CorC diagram: `Right-click -> New -> Other... -> new CorC File`. We name it `iseven`, which yields the project structure:
-[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-project-structure.png]]
+3. Create a new CorC diagram: `Right-click -> New -> Other... -> new CorC File`. We name it `iseven`, which yields the project structure: [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-project-structure.png]]
 4. Now we start creating the CbC program for the [program](#cbc-example). We introduced the `Formula f` including it's pre- and postcondition and the variables `boolean ret` and `int n` inside the `Variables` block using drag-and-drop from the `Palette`.
 [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-formula.png]]
 5. We now introduce a `SelectionStatement s` and add another guard by drag-and-dropping a `ExtraSelection` onto the selection `s`. We also connect the abstract hoare triple `f` with selection `s` using the `Refinement` connection.
