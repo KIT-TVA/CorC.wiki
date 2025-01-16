@@ -1,13 +1,13 @@
-# CorC Ecosystem: What it is and Why it matters
-Functional correctness is a central aspect of any software system. Software development approaches based on test case generation are a fast and reliable way to guarantee a software system's functional correctness partially. However, test case generation's main advantage — partial guarantees — is also its biggest drawback. Comprehensive functional correctness guarantees are needed in many software systems. Verification and test case generation are used to ensure just that.
+# CorC Ecosystem: What it is and why it matters
+Functional correctness is a central aspect of every software system. Software development approaches based on test cases are a fast and reliable way to show that the tested parts of a software system function as intended. However, the test case's main advantage—partial guarantees—is also its biggest drawback. Comprehensive functional correctness guarantees are required in many software systems, and verification is used to ensure that.
 
-CorC is a Java development environment that enables Correctness-By-Construction (CbC) engineering introduced by [Kourie](#references) and [Watson](#references). CbC is based on [Design-by-Contract](#references), which connects contracts with programs. Using logical formulas, a program's contract formally specifies what it expects as input, the precondition, and which outputs it produces, the postcondition. Traditionally, once a program is implemented and specified, it is verified afterward whether it fulfills its obligations according to its contract. This approach is called [post-hoc](#references) verification. The main idea behind CbC is to guide developers in incrementally specifying and implementing a program. Stepwise specification and implementation enable the creation of correct programs by construction since each specification and implementation step can be verified through deductive verifiers. This is the key advantage of CbC compared to post-hoc verification. Implementing a program using CbC starts with an abstract hoare triple `{P}S{Q}` where symbols `P` and `Q` are the pre- and postcondition of the program, respectively, and symbol `S` represents the implementation abstractly. Given a set of *refinement rules*, we can *refine* the symbol `S` iteratively to concrete code. Each refinement rule has side conditions that we must specify.
+Correctness-By-Construction (CbC) engineering introduced by [Kourie and Watson](#references) is based on [Design-by-Contract](#references), which connects contracts with programs. Using logical formulas, a program's contract formally specifies what it expects as input, the precondition, and which outputs it produces, the postcondition. Traditionally, once a program is implemented and specified, it is verified afterwards whether it fulfills its obligations according to its contract. This approach is called [post-hoc verification](#references). The main idea behind CbC is to guide developers in incrementally specifying and implementing a program. Stepwise specification and implementation enable the creation of correct programs by construction since each specification and implementation step can be verified through deductive verifiers. This is the key advantage of CbC compared to post-hoc verification. Implementing a program using CbC starts with an abstract hoare triple `{P}S{Q}` where symbols `P` and `Q` are the pre- and postcondition of the program, and symbol `S` represents the implementation abstractly. Given a set of *refinement rules*, we can *refine* the symbol `S` iteratively to concrete code. Each refinement rule has side conditions that we must specify.
 
 CorC currently contains a plethora of [extensions](#extensions). We call CorC, including all of its extensions, the CorC ecosystem.
 
 ## CbC Example
-We want to create a program that returns `TRUE`, iff some natural number `n` is even, else it returns `FALSE`. We will store the return value in a boolean variable `ret`.
-Given the abstract hoare triple:
+Since the introduction is somewhat abstract, we examine how CbC works in a simple example. We want to create a program that returns `TRUE`, iff some natural number `n` is even, else it returns `FALSE`. We will store the return value in a boolean variable `ret`.
+Given the abstract hoare triple
 
 `{P} S {Q}`
 
@@ -44,8 +44,7 @@ G1 := n % 2 = 0
 G2 := n % 2 != 0
 ```
 
-We have created a fully specified CbC program that can be verified with a deductive verifier like [KeY](https://github.com/KeYProject/key).
-Note that we can also verify every refinement step independently, which is challenging with post-hoc verification.
+We have created a fully specified CbC program that can be verified with a deductive verifier like [KeY](https://github.com/KeYProject/key). One of the main benefits of this approach compared to post-hoc verification is that we can also verify every refinement step independently, which is challenging with post-hoc verification.
 
 ## CbC Refinement Rules
 Following is a list of all existing CbC refinement rules:
@@ -56,25 +55,26 @@ Following is a list of all existing CbC refinement rules:
 - **Repetition** | **{P} do [I, V] G → S od {Q}** iff *(P implies I)* and *(I ∧ ¬G implies Q)* and *{I ∧ G ∧ V=V<sub>0</sub>} S {I ∧ 0≤V ∧ V < V<sub>0</sub>}* and *{I ∧ G} S {I}*
 - **Method Call** | **{P} b := m(a1, ..., an) {Q}** with method *{P′} return r m(param p<sub>1</sub>, ..., p<sub>n</sub>) {Q′}* iff *P implies P′[p<sub>i</sub>\a<sub>i</sub>]* and *Q′[p<sub>old</sub><sup>i</sup> \ a<sub>old</sub><sup>i</sup> , r\b]* implies *Q*
 
-## CorC Example
-Let us consider the program from the [CbC Example](#cbc-example) section. We want to implement that program in CorC.
-
-1. Create a new Java Project: `File -> New -> Project... -> Java Project`.
-2. Create a folder named `iseven` inside the folder `src`.
-3. Create a new CorC diagram: `Right-click -> New -> Other... -> new CorC File`. We name it `iseven`, which yields the project structure: [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-project-structure.png]]
-4. Now we start creating the CbC program for the [program](#cbc-example). We introduced the `Formula f` including it's pre- and postcondition and the variables `boolean ret` and `int n` inside the `Variables` block using drag-and-drop from the `Palette`.
-[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-formula.png]]
-5. We now introduce a `SelectionStatement s` and add another guard by drag-and-dropping a `ExtraSelection` onto the selection `s`. We also connect the abstract hoare triple `f` with selection `s` using the `Refinement` connection.
-[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-selection.png]]
-6. Finally, we add two return assignments `ReturnStatement` and connect them to the selection `s`.
-[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-full.png]]
-7. We now [verify](#verification) the CbC program.
-[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-verified.png]]
-
 ## CorC Refinement Rules
 CorC's refinement rules build a superset of CbC's refinement rules. Additional refinement rules are:
 - **Original Call** | Call the method with the same signature from the parent feature in a [SPL](#software-product-lines).
 - **Return Assignment** | Automatically sets the return variable `ret` to the expression returned inside this assignment.
+
+## CorC Example
+Let us consider the program from the [CbC Example](#cbc-example) section. We want to implement that program in CorC.
+
+1. Create a new Java Project: `File -> New -> Project... -> Java Project`.
+2. Create a folder named `isEven` inside the folder `src`.
+3. Create a new CorC diagram: `Right-click -> New -> Other... -> new CorC File`. We name it `isEven`, which yields the project structure: [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-project-structure.png]]
+4. Now we start creating the CbC [program](#cbc-example). We introduced the `Formula f` including it's pre- and postcondition and the variables `boolean ret` and `int n` inside the `Variables` block using drag-and-drop from the `Palette`.
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-formula.png]]
+5. We now introduce a `SelectionStatement s` and add another guard by drag-and-dropping an `ExtraSelection` onto the selection `s`. We also connect the abstract hoare triple `f` with selection `s` using the `Refinement` connection.
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-selection.png]]
+6. Finally, we add two return assignments `ReturnStatement` and connect them to the selection `s`.
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-full.png]]
+7. We now [verify](#verification) the entire CbC program or each refinement rule separately through the context menu.
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-verified.png]]
+8. (TODO: Java Code Generierung mit Bild hier)
 
 # Project Types
 CorC currently supports three different project types: *Non-object-oriented projects*, *object-oriented projects*, and *software product lines*.
@@ -88,17 +88,18 @@ A non-object-oriented project contains not classes but a finite number of CbC me
 [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-project-structure.png]]
 
 ## Object-Oriented Projects
-Object-oriented projects are based on CbC classes and CbC methods. We may create a CbC class diagram via the file wizard. Upon creation we'll find a new `.cbcclass` file in the project. CbC class diagrams essentially depict a high-level view of the class, its fields, and methods. CbC class diagrams are internally linked to their respective CbC method diagrams, identified through the `.cbcdiagram` file type, so any variable changes are automatically adjusted in the cbc classes and cbc methods. CbC classes must reside in a folder with the same name. CbC methods reside in the same folder as their respective class.
+Object-oriented projects are based on CbC classes and CbC methods. We may create a CbC class diagram via the file wizard. Upon creation we'll find a new `.cbcclass` file in the project. CbC class diagrams essentially depict a high-level view of the class, its fields, and methods. CbC class diagrams are internally linked to their respective CbC method diagrams, identified through the `.cbcdiagram` file type, so any variable changes are automatically adjusted in the CbC classes and CbC methods. CbC classes must reside in a folder with the same name. CbC methods reside in the same folder as their respective class.
 1. Create a new Java project.
 2. Create a folder named `src`.
 3. Create a folder with the name of some class `A` inside `src`.
 4. Create a CbC class named `A` inside folder `A`.
 5. Insert CbC methods belonging to class `A` in folder `A`.
+(TODO: Bsp hier)
 
 [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/oo-structure.png]]
 
 ## Software Product Lines
-We may create [software product lines (SPL)](#references) in CorC. The project structure for SPLs requires additional information about their features and underlying feature model, which is given through a model description file.
+We may implement [software product lines (SPL)](#references) in CorC. The project structure for SPLs requires additional information about their features and underlying feature model, which is given through a model description file.
 1. Create a new Java project.
 2. Create a folder named `src`.
 3. Define a model description file `model.xml` and place it inside the java project.
@@ -119,7 +120,7 @@ The graphical editor provides diagram elements to create CbC programs graphicall
 - The window tabs on the bottom are called `Eclipse property views`. These can be opened and closed on demand through `Window -> Show View -> Other...`.
 
 ## Textual Editor
-In addition to the [graphical editor](#graphical-editor), we provide a textual editor called [*LOST-Editor*](). The LOST-Editor is based on the *LOST* DSL and is accessible through the Eclipse property view (`Window -> Show View -> LOST-Editor`). In LOST, each Line represents an operation or is part of Java code. A Line followed by a tab indicates a new refinement. With this, we get a tree-like code structure in which the number of tabs represents the depth of the tree of a CorC diagram before each refinement. Developers specify refinements sequentially, starting from the abstract hoare triple and continuing through its refinements sequentially. LOST supports the same refinement rules as the graphical editor:
+In addition to the [graphical editor](#graphical-editor), we provide a textual editor called [*LOST-Editor*](). The LOST-Editor is based on the *LOST* DSL and is accessible through the Eclipse property view (`Window -> Show View -> LOST-Editor`). In LOST, each line represents an operation or is part of Java code. A line followed by a tab indicates a new refinement. With this, we get a tree-like code structure in which the number of tabs represents the depth of the tree of a CorC diagram before each refinement. Developers specify refinements sequentially, starting from the abstract hoare triple and continuing through its refinements sequentially. LOST supports the same refinement rules as the graphical editor:
 - `F(pre: [preCondition], post: [postCondition])` - Formula with pre- and post-condition.
 - `C(intm: [intermediateCondition])` - Composition with its intermediate condition.
 - `S(guard: [guard1], guard: [guard2], ...)` - Selection statement and its guards.
@@ -208,6 +209,7 @@ Given the condition `i > 0 -> TRUE`, some possible mutations are the following
 Use the Code to CbC extension to generate a CbC program from plain Java code. The extension generates the corresponding diagram in the graphical editor. Following the creation of the diagram, we must provide missing conditions for the refinement rules. Use the extension by:
 1. Select the Java source file.
 2. Press the context menu option `Generate Diagrams from Class`.
+3. Add additional conditions to the generated Java code using [JML](#references).
 
 ## Information Flow
 The CorC ecosystem supports the definition of information flow policies and provides an extension to create programs that comply to these policies by construction.
