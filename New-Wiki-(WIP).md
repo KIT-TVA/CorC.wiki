@@ -74,7 +74,8 @@ Let us consider the program from the [CbC Example](#cbc-example) section. We wan
 [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-full.png]]
 7. We now [verify](#verification) the entire CbC program or each refinement rule separately through the context menu.
 [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/corc-example-verified.png]]
-8. (TODO: Java Code Generierung mit Bild hier)
+8. To convert the method `isEven` into Java code, we click `Generate Code` in the context menu.
+[[https://github.com/KIT-TVA/CorC/blob/master/Wiki/code-gen.png]]]
 
 # Project Types
 CorC currently supports three different project types: *Non-object-oriented projects*, *object-oriented projects*, and *software product lines*.
@@ -94,7 +95,7 @@ Object-oriented projects are based on CbC classes and CbC methods. We may create
 3. Create a folder with the name of some class `A` inside `src`.
 4. Create a CbC class named `A` inside folder `A`.
 5. Insert CbC methods belonging to class `A` in folder `A`.
-(TODO: Bsp hier)
+(TODO: Example here.)
 
 [[https://github.com/KIT-TVA/CorC/blob/master/Wiki/oo-structure.png]]
 
